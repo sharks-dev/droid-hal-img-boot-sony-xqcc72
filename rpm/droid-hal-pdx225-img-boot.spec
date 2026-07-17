@@ -11,4 +11,7 @@
 
 %define initrd_use_lz4 1
 
+# mkbootimg needs python3
+BuildRequires:  python3-base
+
 %include initrd/droid-hal-device-img-boot.inc
