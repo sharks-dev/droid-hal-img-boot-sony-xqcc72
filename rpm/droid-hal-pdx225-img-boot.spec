@@ -1,6 +1,6 @@
 %define device pdx225
 
-%define mkbootimg_cmd mkbootimg --cmdline 'androidboot.selinux=permissive audit=0' --header_version 3 --os_version 15.2.0 --os_patch_level 2025-10 --kernel %{kernel} --ramdisk %{initrd} --output
+%define mkbootimg_cmd mkbootimg --cmdline 'androidboot.selinux=permissive audit=0' --header_version 3 --os_version 15.0.0 --os_patch_level 2025-09 --kernel %{kernel} --ramdisk %{initrd} --output
 
 %define root_part_label userdata
 
